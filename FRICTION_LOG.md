@@ -11,4 +11,4 @@
 ## Entries
 
 | # | Date | Page or step | What I tried | What I expected | What happened | Category | Severity (week 3) | Status |
-|---|------|--------------|--------------|-----------------|---------------|----------|-------------------|--------|
+| 1 | 2026-12-13 | Step 1: Write the catalog, "Create a file called my-catalog.yaml" | Created the file in File Explorer, opened it in VS Code, pasted the example, and saved it as instructed | A clear instruction for where to create the file and which app to use | The tutorial doesn't say which app to use for creating the file, so I created on File Explorer specifying the extention (.yaml) then opened with VS Code | | | |
